@@ -14,19 +14,18 @@ public class Main {
             System.out.println("Enter the second number: ");
             int secondNumber = scanner.nextInt();
 
+            int result = 0;
+
             if (operation.equals("add")) {
-             int result = firstNumber + secondNumber;
-             System.out.println("The result is: " + result);
+             result = firstNumber + secondNumber;
             }
 
             if (operation.equals("subtract")) {
-                int result = firstNumber - secondNumber;
-                System.out.println("The result is: " + result);
+                 result = firstNumber - secondNumber;
             }
 
             if (operation.equals("multiply")) {
-                int result = firstNumber * secondNumber;
-                System.out.println("The result is: " + result);
+                result = firstNumber * secondNumber;
             }
 
             if (operation.equals("divide")) {
@@ -34,9 +33,11 @@ public class Main {
                 if (secondNumber == 0) {
                     System.out.println("Cannot divide by zero");
                 } else {
-                    int result = firstNumber / secondNumber;
-                    System.out.println("The result is: " + result);
+                    result = firstNumber / secondNumber;
                 }
             }
+
+        System.out.println("The result is: " + result);
+
         }
 }
